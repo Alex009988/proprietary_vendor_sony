@@ -104,6 +104,31 @@ PRODUCT_COPY_FILES += \
     vendor/sony/karin_windy/proprietary/lib/libsomc_yummyrsc.so:system/lib/libsomc_yummyrsc.so \
     vendor/sony/karin_windy/proprietary/lib/libsony_fooddetect.so:system/lib/libsony_fooddetect.so \
     vendor/sony/karin_windy/proprietary/lib/libsony_naruto.so:system/lib/libsony_naruto.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_color_ctrl_plugin.so:system/vendor/lib/camera/libexcal_color_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_debug_display_plugin.so:system/vendor/lib/camera/libexcal_debug_display_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_exposure_ctrl_plugin.so:system/vendor/lib/camera/libexcal_exposure_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_face_detector_plugin.so:system/vendor/lib/camera/libexcal_face_detector_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_flicker_detector_plugin.so:system/vendor/lib/camera/libexcal_flicker_detector_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_focus_stats_conv_plugin.so:system/vendor/lib/camera/libexcal_focus_stats_conv_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_food_comp_plugin.so:system/vendor/lib/camera/libexcal_food_comp_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_food_detector_plugin.so:system/vendor/lib/camera/libexcal_food_detector_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_hal_ctrl_plugin.so:system/vendor/lib/camera/libexcal_hal_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_hdr_plugin.so:system/vendor/lib/camera/libexcal_hdr_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_idt_ctrl_plugin.so:system/vendor/lib/camera/libexcal_idt_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_image_conv_plugin.so:system/vendor/lib/camera/libexcal_image_conv_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_iq_ctrl_plugin.so:system/vendor/lib/camera/libexcal_iq_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_jpeg_enc_plugin.so:system/vendor/lib/camera/libexcal_jpeg_enc_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_lens_ctrl_plugin.so:system/vendor/lib/camera/libexcal_lens_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_motion_estimation_plugin.so:system/vendor/lib/camera/libexcal_motion_estimation_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_multiframe_nr_plugin.so:system/vendor/lib/camera/libexcal_multiframe_nr_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_object_tracker_plugin.so:system/vendor/lib/camera/libexcal_object_tracker_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_req_ctrl_plugin.so:system/vendor/lib/camera/libexcal_req_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_scene_detector_plugin.so:system/vendor/lib/camera/libexcal_scene_detector_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_snapshot_ctrl_plugin.so:system/vendor/lib/camera/libexcal_snapshot_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_splitter_plugin.so:system/vendor/lib/camera/libexcal_splitter_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/camera/libexcal_stream_ctrl_plugin.so:system/vendor/lib/camera/libexcal_stream_ctrl_plugin.so \
+    vendor/sony/karin_windy/proprietary/lib/libsony_fooddetect.so:system/vendor/lib/libsony_fooddetect.so \
+    vendor/sony/karin_windy/proprietary/lib/libsony_naruto.so:system/vendor/lib/libsony_naruto.so \
     vendor/sony/karin_windy/proprietary/lib64/hw/libpn547_fw.so:system/lib64/hw/libpn547_fw.so \
     vendor/sony/karin_windy/proprietary/lib64/libcamera_clientsemc.so:system/lib64/libcamera_clientsemc.so \
     vendor/sony/karin_windy/proprietary/lib64/libidd.so:system/lib64/libidd.so \
@@ -277,6 +302,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/karin_windy/proprietary/vendor/firmware/max11945.bin:system/vendor/firmware/max11945.bin \
     vendor/sony/karin_windy/proprietary/vendor/lib/lib-sec-disp.so:system/vendor/lib/lib-sec-disp.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libQSEEComAPI.so:system/vendor/lib/libQSEEComAPI.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib/libQSEEComAPI.so:system/lib/libQSEEComAPI.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libStDrvInt.so:system/vendor/lib/libStDrvInt.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libactuator_ad5823.so:system/vendor/lib/libactuator_ad5823.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libactuator_ad5823_camcorder.so:system/vendor/lib/libactuator_ad5823_camcorder.so \
@@ -325,6 +351,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/karin_windy/proprietary/vendor/lib/libchromatix_s5k3m2xx_video_4k.so:system/vendor/lib/libchromatix_s5k3m2xx_video_4k.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libdataitems.so:system/vendor/lib/libdataitems.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libdrmfs.so:system/vendor/lib/libdrmfs.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib/libdrmfs.so:system/lib/libdrmfs.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libdrmtime.so:system/vendor/lib/libdrmtime.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libfastcvadsp_stub.so:system/vendor/lib/libfastcvadsp_stub.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libflash_pmic.so:system/vendor/lib/libflash_pmic.so \
@@ -425,30 +452,36 @@ PRODUCT_COPY_FILES += \
     vendor/sony/karin_windy/proprietary/vendor/lib/libqomx_jpegenc.so:system/vendor/lib/libqomx_jpegenc.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libqomx_jpegenc_pipe.so:system/vendor/lib/libqomx_jpegenc_pipe.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/librpmb.so:system/vendor/lib/librpmb.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib/librpmb.so:system/lib/librpmb.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libsecureui.so:system/vendor/lib/libsecureui.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libsecureui_svcsock.so:system/vendor/lib/libsecureui_svcsock.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libseemore.so:system/vendor/lib/libseemore.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libsensor1.so:system/vendor/lib/libsensor1.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libsensor_reg.so:system/vendor/lib/libsensor_reg.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libssd.so:system/vendor/lib/libssd.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib/libssd.so:system/lib/libssd.so \
 	vendor/sony/karin_windy/proprietary/vendor/lib/libthermalclient.so:system/vendor/lib/libthermalclient.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/libvendorconn.so:system/vendor/lib/libvendorconn.so \
     vendor/sony/karin_windy/proprietary/vendor/lib/sensors.ssc.so:system/vendor/lib/sensors.ssc.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/lib-sec-disp.so:system/vendor/lib64/lib-sec-disp.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libQSEEComAPI.so:system/vendor/lib64/libQSEEComAPI.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib64/libQSEEComAPI.so:system/lib64/libQSEEComAPI.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libStDrvInt.so:system/vendor/lib64/libStDrvInt.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libdataitems.so:system/vendor/lib64/libdataitems.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libdrmfs.so:system/vendor/lib64/libdrmfs.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib64/libdrmfs.so:system/lib64/libdrmfs.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libdrmtime.so:system/vendor/lib64/libdrmtime.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libmmcamera2_q3a_core.so:system/vendor/lib64/libmmcamera2_q3a_core.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libmmcamera2_sensor_debug.so:system/vendor/lib64/libmmcamera2_sensor_debug.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libmmcamera2_stats_algorithm.so:system/vendor/lib64/libmmcamera2_stats_algorithm.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/librpmb.so:system/vendor/lib64/librpmb.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib64/librpmb.so:system/lib64/librpmb.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libsecureui.so:system/vendor/lib64/libsecureui.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libsecureui_svcsock.so:system/vendor/lib64/libsecureui_svcsock.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libsensor1.so:system/vendor/lib64/libsensor1.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libsensor_reg.so:system/vendor/lib64/libsensor_reg.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libssd.so:system/vendor/lib64/libssd.so \
+    vendor/sony/karin_windy/proprietary/vendor/lib64/libssd.so:system/lib64/libssd.so \
 	vendor/sony/karin_windy/proprietary/vendor/lib64/libthermalclient.so:system/vendor/lib64/libthermalclient.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libthermalioctl.so:system/vendor/lib64/libthermalioctl.so \
     vendor/sony/karin_windy/proprietary/vendor/lib64/libvendorconn.so:system/vendor/lib64/libvendorconn.so \
